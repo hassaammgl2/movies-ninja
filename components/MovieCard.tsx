@@ -11,7 +11,10 @@ const MovieCard = ({
     release_date,
 }: Movie) => {
     return (
-        <Link href={`/movie/${id}`.toString()} asChild>
+        <Link href={{
+            pathname: "/movies/[id]",
+            params: { id: id.toString() },
+        }} asChild>
             <TouchableOpacity className="w-[30%]">
                 <Image
                     source={{
