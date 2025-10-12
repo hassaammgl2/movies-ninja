@@ -6,15 +6,15 @@ This is an [Expo](https://expo.dev) project created with [`create-expo-app`](htt
 
 1. Install dependencies
 
-   ```bash
-   npm install
-   ```
+    ```bash
+    npm install
+    ```
 
 2. Start the app
 
-   ```bash
-   npx expo start
-   ```
+    ```bash
+    npx expo start
+    ```
 
 In the output, you'll find options to open the app in a
 
@@ -48,3 +48,7 @@ Join our community of developers creating universal apps.
 
 - [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
 - [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+
+eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJmNWU0YWQ3YzM0ZmM1OTY3Yjg1Njc3NmQxNjk1MGRmZiIsIm5iZiI6MTY4MTYwMjU4MC42MzgsInN1YiI6IjY0M2IzODE0NGQ2NzkxMDJlY2Q3MzgxYSIsInNjb3BlcyI6WyJhcGlfcmVhZCJdLCJ2ZXJzaW9uIjoxfQ.h2e9zjZtuLGs1sIfAPW1m6bbdBJTtu4D3UE5qwO-Tlg
+
+f5e4ad7c34fc5967b856776d16950dff
